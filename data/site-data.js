@@ -28,12 +28,12 @@ window.SITE_DATA = {
     suffix: "LLC",
     tagline: "Remodeling and general construction",
     about: "Remodeling, additions and general construction with clear quotes and clean job sites.",
-    phone: "(555) 555-0100",
-    email: "info@example.com",
-    address: "123 Main Street, City, ST 00000",
+    phone: "(628)-600-6359",
+    email: "info@liconstructiongroup.com",
+    address: "Elk Grove, CA",
     hours: "Mon to Fri, 7:00 am to 5:00 pm",
     license: "",
-    serviceAreas: ["Your City", "Nearby City", "Another City"]
+    serviceAreas: ["Northern California"]
   },
 
   social: {
